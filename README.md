@@ -16,7 +16,7 @@ React · Next.js · Node.js · TypeScript · Laravel · Docker · Terraform · A
   <img src="https://skillicons.dev/icons?i=vercel" height="45"/>
 </a>
 &nbsp;
-<a href="https://github.com/Tanvir-Alam625">
+<a href="https://github.com/tanvirops">
   <img src="https://skillicons.dev/icons?i=github" height="45"/>
 </a>
 &nbsp;
@@ -90,15 +90,15 @@ Self-built social media app with post sharing and trending topics
 
 ## GitHub Stats
 
-<img src="https://github-readme-stats.shion.dev/api?username=Tanvir-Alam625&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.shion.dev/api?username=tanvirops&theme=tokyonight&hide_border=true" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Tanvir-Alam625&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=tanvirops&theme=tokyonight&hide_border=true" />
 
 <br/>
 
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Tanvir-Alam625&theme=tokyonight&hide_border=true&layout=compact" />
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=tanvirops&theme=tokyonight&hide_border=true&layout=compact" />
 
 </div>
 
@@ -115,7 +115,7 @@ Self-built social media app with post sharing and trending topics
   <img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
 </a>
 &nbsp;
-<a href="https://github.com/Tanvir-Alam625">
+<a href="https://github.com/tanvirops">
   <img src="https://skillicons.dev/icons?i=github" height="45"/>
 </a>
 &nbsp;
