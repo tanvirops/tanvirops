@@ -8,7 +8,7 @@ React · Next.js · Node.js · TypeScript · Laravel · Docker · Terraform · A
 
 <br/>
 
-<a href="https://www.linkedin.com/in/tanviralam625/">
+<a href="https://www.linkedin.com/in/tanvirops/">
   <img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
 </a>
 &nbsp;
@@ -76,7 +76,7 @@ A powerful JSON-based animation library with 4,800+ icons
 
 Self-built social media app with post sharing and trending topics
 
-<a href="https://threads-eta.vercel.app/">Threads</a>
+<a href="https://threads-dev-tanvir.vercel.app/">Threads</a>
 
 <br/>
 
@@ -111,7 +111,7 @@ Self-built social media app with post sharing and trending topics
   <img src="https://skillicons.dev/icons?i=vercel" height="45"/>
 </a>
 &nbsp;
-<a href="https://www.linkedin.com/in/tanviralam625/">
+<a href="https://www.linkedin.com/in/tanvirops/">
   <img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
 </a>
 &nbsp;
